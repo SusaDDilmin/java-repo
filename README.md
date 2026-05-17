@@ -9,7 +9,7 @@ A small command-line calculator written with only the Java standard library.
 ## Compile
 
 ```powershell
-javac -d out src/main/java/calculator/CalculatorApp.java
+javac -d out src/main/java/calculator/*.java
 ```
 
 ## Run
@@ -21,7 +21,7 @@ java -cp out calculator.CalculatorApp
 ## Test
 
 ```powershell
-javac -d out src/main/java/calculator/CalculatorApp.java src/test/java/calculator/CalculatorSelfTest.java
+javac -d out src/main/java/calculator/*.java src/test/java/calculator/CalculatorSelfTest.java
 java -cp out calculator.CalculatorSelfTest
 ```
 
@@ -34,4 +34,3 @@ java -cp out calculator.CalculatorSelfTest
 - Functions: `sqrt`, `abs`, `sin`, `cos`, `tan`, `log`, `ln`
 
 Inside the calculator, type `help` to see commands, or `exit` to quit.
-
